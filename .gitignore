@@ -1,0 +1,19 @@
+# Compilação e Binários
+Debug/
+Release/
+*.o
+*.su
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# Arquivos locais do STM32CubeIDE
+.settings/
+.analytics
+.gdbinit
+
+# Arquivos de sistema do MacOS
+.DS_Store
+
